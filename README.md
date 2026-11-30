@@ -1,6 +1,7 @@
 ### Backend developer - .NET & TypeScript
 
 🎓 Business Informatics @ Corvinus University of Budapest
+
 💼 Open to part-time / junior backend & full-stack roles
 
 **Currently building:** [dotwire](https://dotwire.dev) – open-source, self-hosted realtime chat layer
@@ -14,7 +15,9 @@ Cut p99 ~4x (110 to 25 ms) from 0.4.0 to 0.4.1 -
 ---
 
 ⚙️ C#, ASP.NET Core, EF Core, PostgreSQL
+
 🧑‍💻 TypeScript, React, Next.js
+
 🐍 Python (ML pipelines)
 
 ---
